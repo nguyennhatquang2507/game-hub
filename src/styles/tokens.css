@@ -1,0 +1,20 @@
+:root {
+  --bg-void: #050508;
+  --bg-deep: #0a0b12;
+  --neon-cyan: #00f0ff;
+  --neon-magenta: #ff2d95;
+  --neon-lime: #b8ff3c;
+  --text-primary: #f2f4ff;
+  --text-muted: #8b90a8;
+  --grid-line: rgba(0, 240, 255, 0.06);
+  --glow-cyan: 0 0 24px rgba(0, 240, 255, 0.45);
+  --glow-magenta: 0 0 24px rgba(255, 45, 149, 0.4);
+  --font-ui: 'Oxanium', sans-serif;
+  --radius: 0.75rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --max-width: 72rem;
+}

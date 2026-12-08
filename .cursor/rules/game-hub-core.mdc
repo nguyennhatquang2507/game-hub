@@ -1,0 +1,35 @@
+---
+description: Game Hub core context — stack, design, structure, approve-before-code workflow
+alwaysApply: true
+---
+
+# Game Hub
+
+This repo is **React + Vite + TypeScript**, not Angular. Prefer project rules here over any global Angular guidance.
+
+## Before any feature / design / architecture change
+
+1. Read `docs/CONTEXT.md`
+2. Update `docs/CONTEXT.md` to reflect the proposed change
+3. Show the user what changed in CONTEXT and **wait for explicit approval**
+4. Only then implement code
+
+Skip CONTEXT update only for trivial fixes (typo, lint, one-line bug) that do not change product scope or design.
+
+## Quick facts
+
+- Data: `src/data/games.json` (+ helpers in `games.ts`)
+- UI: sticky Game Hub header + search; 2-col square cards by category
+- Design: cyber punch — tokens in `src/styles/tokens.css`
+- Single font locked: Oxanium only (webfont) — no second family unless user asks
+- UI entry: `src/pages/HubPage.tsx`
+- Pages base path: `/game-hub/` (production); local dev base `/`
+- Deploy: `.github/workflows/deploy.yml` → GitHub Pages
+
+## Coding norms
+
+- Standalone functional React components; TypeScript strict
+- Colocate CSS Modules with pages/components
+- Extend catalog via `games.json`, not hard-coded UI lists
+- Keep phase-1 scope: no embedding game engines until CONTEXT says so
+- **No backend ever** — static web only (GitHub Pages). Multiplayer later via WebRTC peer (not built yet)

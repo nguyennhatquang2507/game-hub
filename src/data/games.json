@@ -1,0 +1,244 @@
+{
+  "categories": [
+    { "id": "poker", "name": "Poker game", "order": 1 },
+    { "id": "board", "name": "Board game", "order": 2 },
+    { "id": "party", "name": "Party game", "order": 3 },
+    { "id": "arcade", "name": "Arcade", "order": 4 }
+  ],
+  "games": [
+    {
+      "id": "bai-tien-len",
+      "name": "Bài Tiến Lên",
+      "categoryId": "poker",
+      "status": "live",
+      "href": "https://nguyennhatquang2507.github.io/bai-tien-len/",
+      "description": "Tiến lên miền Nam — đánh bài chiến thuật cổ điển.",
+      "icon": "icons/bai-tien-len.svg"
+    },
+    {
+      "id": "bai-cao",
+      "name": "Bài Cào",
+      "categoryId": "poker",
+      "status": "live",
+      "href": "https://nguyennhatquang2507.github.io/bai-cao/",
+      "description": "Bài ba lá — so điểm cào, nhanh và gay cấn.",
+      "icon": "icons/bai-cao.svg"
+    },
+    {
+      "id": "xi-dach",
+      "name": "Xì Dách",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Blackjack kiểu Việt — cố gắng tiến gần 21.",
+      "icon": "icons/xi-dach.svg"
+    },
+    {
+      "id": "xi-to",
+      "name": "Xì Tố",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Poker Việt — tố, theo, hoặc bỏ bài.",
+      "icon": "icons/xi-to.svg"
+    },
+    {
+      "id": "uno",
+      "name": "Uno",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Bài màu sắc — khớp số/màu, dùng lá đặc biệt.",
+      "icon": "icons/uno.svg"
+    },
+    {
+      "id": "phom",
+      "name": "Phỏm",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Ăn bài, hạ phỏm — đua về tay không.",
+      "icon": "icons/phom.svg"
+    },
+    {
+      "id": "mau-binh",
+      "name": "Mậu Binh",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Xếp 13 lá thành ba chi — so chi với đối thủ.",
+      "icon": "icons/mau-binh.svg"
+    },
+    {
+      "id": "lieng",
+      "name": "Liêng",
+      "categoryId": "poker",
+      "status": "coming-soon",
+      "description": "Ba lá so điểm — nhanh, căng, dễ nghiện.",
+      "icon": "icons/lieng.svg"
+    },
+    {
+      "id": "co-ca-ngua",
+      "name": "Cờ Cá Ngựa",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Đua ngựa về đích — xúc xắc và chiến thuật.",
+      "icon": "icons/co-ca-ngua.svg"
+    },
+    {
+      "id": "lo-to",
+      "name": "Lô Tô",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Bingo vui nhộn — nghe số và tô bảng.",
+      "icon": "icons/lo-to.svg"
+    },
+    {
+      "id": "co-ty-phu",
+      "name": "Cờ Tỷ Phú",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Mua đất, xây nhà — trở thành tỷ phú.",
+      "icon": "icons/co-ty-phu.svg"
+    },
+    {
+      "id": "domino",
+      "name": "Domino",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Nối quân domino khớp số hai đầu.",
+      "icon": "icons/domino.svg"
+    },
+    {
+      "id": "co-vua",
+      "name": "Cờ Vua",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Chiếu tướng kinh điển — trí tuệ trên bàn 8×8.",
+      "icon": "icons/co-vua.svg"
+    },
+    {
+      "id": "co-tuong",
+      "name": "Cờ Tướng",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Cờ Trung Hoa — bảo vệ tướng trong cung.",
+      "icon": "icons/co-tuong.svg"
+    },
+    {
+      "id": "co-caro",
+      "name": "Cờ Ca Rô",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Năm ô liên tiếp — X và O trên lưới.",
+      "icon": "icons/co-caro.svg"
+    },
+    {
+      "id": "co-vay",
+      "name": "Cờ Vây",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Vây đất, bắt quân — sâu và tinh tế.",
+      "icon": "icons/co-vay.svg"
+    },
+    {
+      "id": "o-an-quan",
+      "name": "Ô Ăn Quan",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Trò dân gian Việt — rải quan và ăn ô.",
+      "icon": "icons/o-an-quan.svg"
+    },
+    {
+      "id": "co-dam",
+      "name": "Cờ Đam",
+      "categoryId": "board",
+      "status": "coming-soon",
+      "description": "Checkers — nhảy bắt quân đối phương.",
+      "icon": "icons/co-dam.svg"
+    },
+    {
+      "id": "ma-soi",
+      "name": "Ma Sói",
+      "categoryId": "party",
+      "status": "coming-soon",
+      "description": "Party game suy luận — tìm ma sói trong làng.",
+      "icon": "icons/ma-soi.svg"
+    },
+    {
+      "id": "ai-la-trieu-phu",
+      "name": "Ai Là Triệu Phú",
+      "categoryId": "party",
+      "status": "coming-soon",
+      "description": "Trả lời câu hỏi — tiến tới giải thưởng lớn.",
+      "icon": "icons/ai-la-trieu-phu.svg"
+    },
+    {
+      "id": "bau-cua",
+      "name": "Bầu Cua",
+      "categoryId": "party",
+      "status": "coming-soon",
+      "description": "Lắc bầu cua tôm cá — may rủi ngày Tết.",
+      "icon": "icons/bau-cua.svg"
+    },
+    {
+      "id": "noi-tu",
+      "name": "Nối Từ",
+      "categoryId": "party",
+      "status": "coming-soon",
+      "description": "Nối chữ nhanh — đừng để đứt mạch.",
+      "icon": "icons/noi-tu.svg"
+    },
+    {
+      "id": "doan-hinh",
+      "name": "Đoán Hình",
+      "categoryId": "party",
+      "status": "coming-soon",
+      "description": "Vẽ và đoán — cười nghiêng ngả cùng bạn.",
+      "icon": "icons/doan-hinh.svg"
+    },
+    {
+      "id": "ran-san-moi",
+      "name": "Rắn Săn Mồi",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Điều khiển rắn ăn mồi, tránh va chạm.",
+      "icon": "icons/ran-san-moi.svg"
+    },
+    {
+      "id": "flappy",
+      "name": "Flappy",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Bay qua ống — nhịp độ nhanh, phản xạ cao.",
+      "icon": "icons/flappy.svg"
+    },
+    {
+      "id": "xep-gach",
+      "name": "Xếp Gạch",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Tetris-style — xếp khối, xóa hàng.",
+      "icon": "icons/xep-gach.svg"
+    },
+    {
+      "id": "pha-gach",
+      "name": "Phá Gạch",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Đập bóng phá gạch — giữ bóng trên thanh.",
+      "icon": "icons/pha-gach.svg"
+    },
+    {
+      "id": "dao-vang",
+      "name": "Đào Vàng",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Móc vàng, tránh đá — đua điểm thời gian.",
+      "icon": "icons/dao-vang.svg"
+    },
+    {
+      "id": "bong-ro",
+      "name": "Bóng Rổ",
+      "categoryId": "arcade",
+      "status": "coming-soon",
+      "description": "Ném rổ timing — ghi điểm liên hoàn.",
+      "icon": "icons/bong-ro.svg"
+    }
+  ]
+}
